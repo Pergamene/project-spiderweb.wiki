@@ -14,9 +14,9 @@ Note that the prototype specifically does not cover:
 
 * Maps, and coordinates on the Maps
 * Calendars, and events on the Calendars
-* Enum Properties, and Enum Property pages.
-* Pivot tables.
-* Advanced Searching of pages.
+* Enum Properties, and Enum Property pages
+* Pivot tables
+* Advanced Searching of pages
 * Collaboration: Public, Link Only, Versioning
 * Campaign Management
 
