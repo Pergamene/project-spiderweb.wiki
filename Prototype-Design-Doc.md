@@ -1,52 +1,50 @@
-# Prototype Design Doc
+# Summary
 
-## Summary
+## User Stories
 
-### User Stories
+# Design
 
-## Design
+## Features
 
-### Features
+## Components
 
-### Components
+## Infrastructure
 
-### Infrastructure
+## Architecture
 
-### Architecture
+## Data Model
 
-### Data Model
+## API
 
-### API
+## Monitoring
 
-### Monitoring
+### Loggging
 
-#### Loggging
+### Alerting
 
-#### Alerting
+### Healthchecks
 
-#### Healthchecks
+# Risks
 
-## Risks
+## General Concerns
 
-### General Concerns
+## Dependencies
 
-### Dependencies
+## Scalability
 
-### Scalability
+### Load
 
-#### Load
+### Performance
 
-#### Performance
+## Testing
 
-### Testing
+### Functional Testing
 
-#### Functional Testing
+### API Testing
 
-#### API Testing
+### Integration/E2E Testing
 
-#### Integration/E2E Testing
-
-#### Stress Testing
+### Stress Testing
 
 # Appendix
 
