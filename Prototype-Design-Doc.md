@@ -4,7 +4,7 @@ The prototype for Project Spiderweb is meant to provide users with a way to crea
 
 ## User Stories
 
-* As a user, I should be able to create/modify/delete Pages, including its a title and summary.  Pages should be defined under a Page template, showing different Property, Detail, and Relation options depending on the configuration of the template.  I should be able to create/modify/delete templates.
+* As a user, I should be able to create/modify/delete Pages, including its a title and summary.  Pages should be defined under a Page template, showing different Property, Detail, and Relation options depending on the configuration of the template.
 * As a user, I should be able to search for a Page based on its title and have an overview page, potentially showing the last 10 updated pages.
 * As a user, I should be able to create/modify/delete Details on a page in markdown-like format.  I should be able to preview the markdown and update any Page links referenced in the markdown at Preview.
 * As a user, I should be able to create/modify/delete Properties on a Page, defining a key, value, and value type.  Keys should be searchable and I should be able to create/modify/delete Property keys.
@@ -12,6 +12,7 @@ The prototype for Project Spiderweb is meant to provide users with a way to crea
 
 Note that the prototype specifically does not cover:
 
+* Page Template editing.
 * Maps, and coordinates on the Maps
 * Calendars, and events on the Calendars
 * Enum Properties, and Enum Property pages
@@ -23,6 +24,21 @@ Note that the prototype specifically does not cover:
 # Design
 
 ## Features
+
+### Page Templates
+
+A Page Template is a user-defined configuration of what options are available for a Page that is set to that Page Template.  For example, a Page Template should determine what Properties are the default for a Page (e.g. a Person Page may have the default properties, `Age`, `Gender`, `Occupation`, etc.) and whether or not a Page has coordinates on a map.
+
+Page Templates will start as something that Admins define directly in the database, but the data structure will be structured for easy manipulation beyond the initial prototype design.
+
+### Pages
+
+A Page is an object that has a title, summary, and Page Template.  Depending on the Page Template, a Page may also have:
+
+* the ability to set coordinates, events, Properties, Details, and Relations
+* predefined Properties Details, and Relations
+
+Updating Page titles does not alter existing Relations and the Relations' text (at least for the prototype), nor will deleting a Page remove the Relation link.  Instead, a user may always be able to navigate back to a deleted Page if they hit the Page Id directly or if the Page Id is set in existing links.  Rather, deleted Pages will no longer show in searches.  A deleted Page will also show a banner indicating it is deleted and uneditable with the ability to revert the delete.
 
 ## Components
 
